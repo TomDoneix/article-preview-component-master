@@ -1,0 +1,75 @@
+:root{
+  --colors-grey-900:#48556a;
+  --colors-grey-500:#6e8098;
+  --colors-grey-400:#9daec2;
+  --colors-grey-200:#ecf2f8;
+  --colors-white:#ffffff;
+  --spacing-200: 1rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+  --spacing-600: 3rem;
+  --spacing-700: 3.5rem;
+  --spacing-800: 4rem;
+  --spacing-1300: 6.5rem;
+  --spacing-2000: 10rem;
+  --spacing-0: 0rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:is(h1, h2) {
+    margin: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0 var(--spacing-300);
+    background: var(--colors-grey-200)
+}
+
+/* LAYOUT */
+main {
+    display: grid;
+    align-self: center;
+    max-width: 45.625rem;
+    background: var(--colors-white);
+}
+
+.hero {
+    height: 12.5rem;
+    background: url('/images/drawers.jpg') no-repeat center / cover;
+}
+
+@media screen and (width > 48rem) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero {
+        min-height: 100%;
+    }
+}
+
+/* PROFIL */
+.profil {
+    display: grid;
+    grid-template-columns: var(--spacing-500) 1fr var(--spacing-500);
+}
+
+.profil img:first-of-type {
+    height: var(--spacing-500);
+    width: var(--spacing-500);
+    border-radius: 50%;
+}
+
+/* TIP */
+.tip {
+    display: none;
+}
+
+
